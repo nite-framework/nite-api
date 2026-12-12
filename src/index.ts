@@ -1,4 +1,4 @@
-import { type CompiledContract, type Contract } from "@midnight-ntwrk/compact-js";
+import { type CompiledContract, type Contract } from "@midnightntwrk/compact-js";
 import { ContractState } from "@midnight-ntwrk/compact-runtime";
 import {
   deployContract,
@@ -7,8 +7,8 @@ import {
   type Ledger9FinalizedCallTxData,
   type Ledger9FoundContract,
   type Ledger9TransactionContext,
-} from "@midnight-ntwrk/midnight-js-contracts";
-import { type MidnightProviders, type PrivateStateId } from "@midnight-ntwrk/midnight-js-types";
+} from "@midnightntwrk/midnight-js-contracts";
+import { type MidnightProviders, type PrivateStateId } from "@midnightntwrk/midnight-js-types";
 import { type Logger } from "pino";
 import { combineLatest, concat, from, map, type Observable, tap } from "rxjs";
 
